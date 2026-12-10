@@ -1,4 +1,4 @@
-
+import java.util.Scanner;
 public class NestedLoops {
 
 	public static void main(String[] args) {
@@ -12,7 +12,14 @@ public class NestedLoops {
 //		4	8	12	16	20	24
 //		5	10	15	20	25	30
 //		6	12	18	24	30	36
-
+		Scanner in = new Scanner(System.in);
+		System.out.println("Give me a number!");
+		int num1 = in.nextInt();
+		System.out.println("Give me a number!");
+		int num2 = in.nextInt();
+	
+	
+	
 	}
 
 }

@@ -11,8 +11,8 @@ public class ArraysPractice {
 		Scanner in = new Scanner (System.in); 
 		
 		System.out.println("Give me a size!");
-		double size = in.nextDouble();
-
+		int size = in.nextInt();
+		
 	}
 
 }
