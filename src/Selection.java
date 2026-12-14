@@ -16,17 +16,35 @@ public class Selection {
 		double income = in.nextDouble();
 		if (income < 49021) {
 			double incometaxed = income * 0.85;
-		 System.out.println(incometaxed);
+			System.out.println("your income after tax is $"+incometaxed +"!");
 		}
 		if (income < 98041 ) {
 			if (income > 49020) {
 				double incometaxed = income * 0.795;
-				System.out.println(incometaxed);
+				System.out.println("your income after tax is $"+incometaxed +"!");
+			}
+			if (income < 151979){
+				if(income > 98040) {
+					double incometaxed = income * 0.74;
+					System.out.println("your income after tax is $"+incometaxed +"!");
+				}
+				
 			}
 			
-			
 		}
+		if (income <  216512){
+			if(income > 151978) {
+				double incometaxed = income * 0.74;
+				System.out.println("your income after tax is $"+incometaxed +"!");
+			
 		
 	}
 
+   }
+		
+		if (income > 216511) {
+			double incometaxed = income * 0.66;
+			System.out.println("your income after tax is $"+incometaxed +"!");
+		}
+  }
 }
